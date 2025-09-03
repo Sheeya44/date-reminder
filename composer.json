@@ -1,0 +1,22 @@
+{
+    "name": "sheeya/date-reminder",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Sheeya\\Remindate\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "sheeya maharjan",
+            "email": "maharjansheeya@gmail.com"
+        }
+    ],
+    "require": {
+        "rakit/validation": "^1.4",
+        "twig/twig": "^3.0"
+    },
+    "require-dev": {
+        "symfony/var-dumper": "^7.3"
+    }
+}
